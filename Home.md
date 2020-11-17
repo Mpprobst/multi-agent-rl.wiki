@@ -1,3 +1,8 @@
 Welcome to the multi-agent-rl wiki!
 
-Here are some posts that will help us stay coordinated so that we have an easy time working together.
+## Important general notes:
+1. We are using the pytorch library.
+2. We are using standard python semantics and naming conventions.
+3. We are using the git flow workflow
+
+More on these topics in different wikis.
