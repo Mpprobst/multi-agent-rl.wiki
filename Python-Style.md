@@ -13,7 +13,7 @@ Purpose: explains the objective of this file.
 """
 
 # comment explains what this class does
-def class my_class:
+def class MyClass:
     def __init__(self):
         self.my_int = 0
     
